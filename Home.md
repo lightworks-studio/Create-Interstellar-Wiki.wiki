@@ -15,33 +15,7 @@ This is the spiritual successor to Create Liftoff.
 
 ## Public Beta Scope
 
-Focus efforts on what is in scope for the public beta, and save everything else for later. New features must be discussed and planned before implementation to avoid bloated, unfocused content.
-
-### In Scope
-
-- Just one fictional solar system for the public beta.
-- 6 fictional planets, one of which is Earth:
-  - Overworld (Earth)
-  - Moon
-  - Mars (Aridion)
-  - Venus (Caldera)
-  - Mercury (Lithon)
-  - Caelum-4b (new planet; has a ring, copy Saturn's model)
-- A system for discovering planets and finding trajectories to them (WIP).
-  - Radars
-  - Telescopes
-  - Ensure the discovery process implements all of Minecraft's systems.
-  - We may be able to get to the moon before the End dimension, but all other planets require getting to the End first.
-- A system for navigating with a spaceship.
-  - Kinetic solver for easy maneuverability.
-  - Interplanetary navigator (design still WIP).
-- Gravity / orbiting of planets within the universe.
-- Possibly, a system for easier maneuverability in zero gravity.
-  - Magnetic boots?
-  - Player tilting?
-- New redstone link stuff for easier connectivity.
-  - Frequency filter hub
-  - Frequency filter item
+Focus efforts on what is in scope for the public beta, and save everything else for later. New features must be discussed and planned before implementation to avoid bloated, unfocused content. **See [[Todo]] For the list of items that are in scope**
 
 ## Lore
 
