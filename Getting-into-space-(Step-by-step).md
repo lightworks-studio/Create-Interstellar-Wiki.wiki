@@ -6,9 +6,10 @@
 2. Make a sextant  
    1. Obtain the Sidereal Anchor in the sextant  
       1. To calibrate, enter view of the sextant, and locate 3 or more fixed planetary bodies (stars or the sun)  
-3. Find angles of planetary bodies using the sextant  
+3. Find angles of planetary bodies using the sextant
    1. Use the telescope while holding our sextant to see the coordinates relative to our sextants anchor.  
    2. It must be consistent between readings, If we have no sextant, the telescope cannot show any angular coordinates.
+4. Repeatedly gather 6 individual sightings with a graph chart, each row must have: time, X, and Y
 
 ## Obtain earth orbital trajectory first (same as how we get planet data, but we point it at the sun instead)
 
