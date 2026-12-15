@@ -1,5 +1,7 @@
 Welcome to the Create-Interstellar-Wiki!
 
+**Visit the [To-Do Board (Github)](https://github.com/orgs/lightworks-studio/projects/4).** It is where all our specific tasks are created and assigned. 
+
 ## Project Vision
 
 This is the spiritual successor to Create Liftoff.
