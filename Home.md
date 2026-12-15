@@ -15,7 +15,7 @@ This is the spiritual successor to Create Liftoff.
 
 ## Public Beta Scope
 
-Focus efforts on what is in scope for the public beta, and save everything else for later. New features must be discussed and planned before implementation to avoid bloated, unfocused content. **See [[To-do]] For the list of items that are in scope**
+Focus efforts on what is in scope for the public beta, and save everything else for later. New features must be discussed and planned before implementation to avoid bloated, unfocused content. **See [[Todo & Scope]] For the list of items that are in scope**
 
 ## Lore
 
