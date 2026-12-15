@@ -4,6 +4,7 @@
 
 ## Design
 * [[Create Interstellar Design]]
+* [[Getting into space (Step by step)]]
 * [[Systems & Blocks]]
 
 ## Bugs
