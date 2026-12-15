@@ -1,4 +1,5 @@
-# Bugfixes / general reliability updates (KEEP all checked bullet points here, in case we find some edge cases under which these still occur)
+# Bugfixes / general reliability updates
+(KEEP all checked bullet points here, in case we find some edge cases under which these still occur)
 - [X] Sable causes players to lose the sublevel if they long out and the sublevel is going fast
 - [X] Foolproof the dimension change system so players can never lose their ship 
 - [X] Fix a bug when entering the planet, the player loses their ship
