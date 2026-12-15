@@ -1,6 +1,6 @@
 # Create Interstellar - Internal Wiki
 * [[Home]]
-* [[To-do]]
+* [[Todo & Scope]]
 
 ## Design
 * [[Create Interstellar Design]]
