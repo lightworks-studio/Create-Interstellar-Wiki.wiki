@@ -4,8 +4,6 @@
 
 ## Design
 * [[Create Interstellar Design]]
-* [[Future Ideas]]
-* [[Navigation & Flight]]
 * [[Systems & Blocks]]
 
 ## Bugs
