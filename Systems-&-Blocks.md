@@ -48,12 +48,9 @@ Goal: wireless signals without endless frequency searching and collision issues.
 
 
 # Flight Director
-
 Takes as input, a sextant for a target.
-
 * If we want temporary means, we still have to re-bind the sextant after flight, Or we could use a flight plan, bound to a sextant?
-
-It controls a kinetic solver to get us towards the destination while avoiding obstacles, drift and other things.
+* It controls a kinetic solver to get us towards the destination while avoiding obstacles, drift and other things.
 
 1. Flies us up  
 2. Travels us to a target destination while avoiding obstacles  
@@ -61,17 +58,15 @@ It controls a kinetic solver to get us towards the destination while avoiding ob
    * We have an auto lander block which makes it easier for the player to safely land the ship on the planet. Or The player can build their own landing means easily using components provided to do so. 
 
 # Components provided to allow players to build their own navigation/landing systems
-
 * Sextant seeker  
   * Like a lodestone tracker but in 3d.  
-* ~~Lidar~~ Radar used for distance detection  
+* ~~Lidar (or radar) used for distance detection ~~
   * Determine large distances  
   * If we cant easily repurpose transmitters for distance detection, we will just use lidar.  
 * A block that sets the target orientation of a kinetic solver.  
-* We already have a block that sets the target position of a kinetic solver (the flight director)
+* We already have a block that sets the target position of a kinetic solver (it is the flight director)
 
 # Sextant
-
 * You can look into it  
 * We have the ability to select one or more planetary bodies.  
 * You can only select planets if they are in an almanac (in inventory)  
@@ -87,20 +82,18 @@ It controls a kinetic solver to get us towards the destination while avoiding ob
 * We can specify as many bodies as we want, but we need at least 3 static bodies for an accurate reading of a telescope.
 
 # Telescope
-
 * Requires a sextant to get precise coordinates from  
 * We right click the telescope with the sextant in hand to open it with coordinates. If we aren’t holding a sextant in offhand or right hand, the coordinates will not show, and vector coordinate readings will simply be 0,0
 
 # Graph charts
-
 * We can make a standard graph chart  
 * We need a special graph chart that has its column headers preset  
   * It automatically sets its name to the target planet being observed. If we point it at the sun, the target planet becomes the planet we are currently on.
 
-# Astronomy table
-* Chart Orbit graph  
-* Extra resources (Paper, books, or ink)  
-* \= Solved Orbital Chart
+## Graph writer
+* Writes timeseries data to a graph chart
+* Submit data via vector links
+* Append to row using a redstone pulse
 
 # ~Radar~
 Save this one for later
@@ -112,9 +105,12 @@ Save this one for later
 * We need to do our own math to calculate the time we recorded that data.  
 * We can use dishes to reflect and focus the signals towards a specific point or use antenna to broadcast the signal in all directions.
 
+# Astronomy table
+* Chart Orbit graph  
+* Extra resources (Paper, books, or ink)  
+* \= Solved Orbital Chart
 
-# Almanac
-
+# Almanac (item)
 Allow multiple **Orbital Charts** (Earth/Home, Sun, target planets, and telescope-only moons) to be bound into an almanac.
 
 # Magnetic boots  
