@@ -60,7 +60,7 @@ Takes as input, a sextant for a target.
 # Components provided to allow players to build their own navigation/landing systems
 * Sextant seeker  
   * Like a lodestone tracker but in 3d.  
-* ~~Lidar (or radar) used for distance detection ~~
+* ~~Lidar (or radar) used for distance detection~~
   * Determine large distances  
   * If we cant easily repurpose transmitters for distance detection, we will just use lidar.  
 * A block that sets the target orientation of a kinetic solver.  
