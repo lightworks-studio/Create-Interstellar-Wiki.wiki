@@ -5,7 +5,7 @@ A method for sending data (information) that couldn't otherwise be sent via reds
 - For the link: sender and receiver mode exactly like the redstone link.
 - Specify the frequency with 2 item inputs.
 - For wiring, connect electrical lines to send data.
-- A display link is used to relay "display" information from a compatible block to a display board, lectern, nixie tubes, or sign. We can use it to allow a block to display dynamic text-based information.
+- A display link is used to relay "display" information from a compatible block to a display board, lectern, nixie tubes, or sign. We can use it to allow a block to display dynamic text-based information for many interstellar blocks we already have.
 
 ### Vector as Fixed-Width Bundle
 - Instead of infinite-length lists, treat a vector as a fixed-width bundle (like 4 or 6 numbered slots, labeled 1–6 or X, Y, Z, W / A, B, C, D).
@@ -14,25 +14,19 @@ A method for sending data (information) that couldn't otherwise be sent via reds
 ### Planned Vector Components
 - Vector store: easy reading and writing of vector data.
 - Vector link: analog of redstone link.
-- Radar transceiver.
 - Graph writer and graph reader.
-- Vector servo.
 
-## Vector Servo
-- Specify angle using numerical (vector) data.
-- Optionally specify the angle using redstone.
-
-## Frequency Filter / Frequency Hub
+# Frequency Filter / Frequency Hub
 Goal: wireless signals without endless frequency searching and collision issues. Drive-by-wire style where signals point to a central hub.
 
-### Frequency Filter (Item)
+## Frequency Filter (Item)
 - The frequency hub can produce a frequency filter.
 - Contains a UUID for the ship.
 - The ship UUID is linked to the frequency hub; the frequency hub can change the ship UUID of all frequency filters produced by the hub.
 - We can only change this by rotating the UUID for all frequency filters on the frequency hub.
 - Contains a name for the specific frequency (e.g., "Ship thrusters" or "Ship pan X") — a human-readable ID for a redstone link.
 
-### Frequency Hub
+## Frequency Hub
 - Contains a list of all frequency filter names registered within the system.
 - Each frequency filter name maps to a redstone frequency filter ship UUID.
 - If we change the frequency ship UUID in the hub, it will rearrange it on all redstone links registered within the frequency hub.
