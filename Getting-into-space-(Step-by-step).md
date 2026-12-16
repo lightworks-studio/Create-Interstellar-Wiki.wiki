@@ -4,6 +4,10 @@
 2. Record its coordinates and the current time, save to a graph (using a graph writer)
 3. When we have sufficient data points, put it into an astronomy table, alongside a book.
 4. We get an orbital chart. We can combine an orbital chart with a book to make an astronomy table, or put an orbital chart with an existing astronomy table to add it to the entry.
+
+# Step 2: Make alminac, bind sextant to target planet
 5. We select the planetary body with a sextants (We can only select planetary bodies with almanacs containing planets we have documented) (Hold the alminac in your inventory and use a sextant to select said planet)
+
+# Step 3: Build spaceship, Set target destination
 6. Put the bound sextant into a flight director computer
 7. We can now fly!
