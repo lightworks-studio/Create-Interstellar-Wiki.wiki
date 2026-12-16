@@ -43,13 +43,8 @@ Goal: wireless signals without endless frequency searching and collision issues.
 
 
 # Flight Director
-Takes as input, a sextant for a target.
-* If we want temporary means, we still have to re-bind the sextant after flight, Or we could use a flight plan, bound to a sextant?
-* It controls a kinetic solver to get us towards the destination while avoiding obstacles, drift and other things.
-
-1. Flies us up  
-2. Travels us to a target destination while avoiding obstacles  
-3. When we get close to the target, turn on a redstone pulse to signal whatever landing circuits we need to begin.  
+Takes as input, a sextant for a target. It controls a kinetic solver to move us to a target destination while avoiding obstacles.
+- When we get close to the target, turn on a redstone pulse to signal whatever landing circuits we need to begin.  
    * We have an auto lander block which makes it easier for the player to safely land the ship on the planet. Or The player can build their own landing means easily using components provided to do so. 
 
 # Components provided to allow players to build their own navigation/landing systems
