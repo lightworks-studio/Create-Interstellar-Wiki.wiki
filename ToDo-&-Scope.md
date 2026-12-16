@@ -19,6 +19,7 @@
   - [X] Auto Lander
   - [ ] Sextant Tracker
   - [ ] A block to detect velocity
+  - [ ] A block to detect gravity
   - [ ] Kinetic Alignment block (Sets target orientation of kinetic solver)
 
 # Misc
