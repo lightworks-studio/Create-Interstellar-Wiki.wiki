@@ -29,6 +29,8 @@
   - [ ] Magnetic boots?
   - [ ] Player tilting?
 - [ ] New metal blocks! (Think create steam n rails)
+- [ ] A liquid fuel thruster (A rocket thruster but without the oxygen requirement
+- [ ] DESIGN FIRST: Thruster rework, to make assembling thrusters more customizable and fun?
 
 # Computing / Information
 - [ ] New redstone link stuff for easier connectivity.
@@ -45,3 +47,5 @@
 
 # Polishing of existing features
 - [ ] ...
+- [ ] Ensure all endpoints (RCS thruster) Work with kinetic solver
+- [ ] Fix kinetic solver cheat force to work only when we have the endpoints to do so
