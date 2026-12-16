@@ -1,3 +1,7 @@
+The easiest way to design the system for progression is
+1. functionality first (Do what the easiest thing is to get us into space with the proper blocks / items)
+2. Add gating and progression later (Its easier to add progression steps in-between what was easy, than to remove or refactor existing progression later)
+
 # Step 1: Get orbital trajectory of target planet
 0. Calibrate a sextants to use background stars as a frame of reference
 1. Observe the planet through a telescope (Using the sextants)
