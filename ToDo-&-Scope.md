@@ -18,6 +18,7 @@
   - [X] Interplanetary navigator.
   - [X] Auto Lander
   - [ ] Sextant Tracker
+  - [ ] A block to detect velocity
   - [ ] Kinetic Alignment block (Sets target orientation of kinetic solver)
 
 # Misc
