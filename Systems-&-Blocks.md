@@ -1,5 +1,6 @@
 
-# Vector Transmission
+# Vector Data
+## Vector transmission
 A method for sending data (information) that couldn't otherwise be sent via redstone. Also useful for computational purposes.
 
 - For the link: sender and receiver mode exactly like the redstone link.
@@ -11,7 +12,7 @@ A method for sending data (information) that couldn't otherwise be sent via reds
 - Instead of infinite-length lists, treat a vector as a fixed-width bundle (like 4 or 6 numbered slots, labeled 1–6 or X, Y, Z, W / A, B, C, D).
 - Minecraft-friendly: players can visually see all slots on a block's side, a Nixie Tube bank, or a Display Board without needing a scrollable array inspector GUI. If they need more data, they chain packets sequentially using a redstone pulse (just like the Graph Writer writes one row per pulse).
 
-### Planned Vector Components
+## Planned Vector Components
 - Vector store: easy reading and writing of vector data.
 - Vector link: analog of redstone link.
 - Graph writer and graph reader.
