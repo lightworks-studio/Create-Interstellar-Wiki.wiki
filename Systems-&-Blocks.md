@@ -41,6 +41,10 @@ Goal: wireless signals without endless frequency searching and collision issues.
 - A dual-chambered tank that takes in oxygen and fuel, for easy access to thrusters.
 - Added because we need a way to increase thruster size/capacity without adding more thrusters.
 
+# Kinetic solver
+
+The kinetic solver is the block responsible for simplifying control of a spaceship, we specify  target orientation and position and the kinetic solver moves connected endpoints to reach that point,
+
 
 # Flight Director
 Takes as input, a sextant for a target. It controls a kinetic solver to move us to a target destination while avoiding obstacles.
