@@ -10,7 +10,6 @@
   - [ ] Caelum-4b (The water planet)
 
 # A system for discovering planets and finding trajectories to them.
-  - [ ] ~Radars (Save until after we have a clear plan for these)~
   - [X] Sexton and astronomy table (gathering orbital charts)  
   - [X] Telescope
 
