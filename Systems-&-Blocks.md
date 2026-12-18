@@ -1,3 +1,13 @@
+# What still needs to be planned?
+* How to switch off vector signals, signal switch?
+  * Low priority
+* Revisit progression, to ensure we can properly gate planets in a satisfactory way
+  * Low priority, Wait until After implementing other systems
+* What to do with block variants that we are removing (aridion steel, tungsten?)
+  * High priority, We want to keep the cool textures, but not include useless metal blocks that don't do anything.
+* How to style vector data to make it feel create centered
+  * Low priority, aesthetic issue, not functional one.
+
 # Vector Data
 See [[Vector Data]]
 
