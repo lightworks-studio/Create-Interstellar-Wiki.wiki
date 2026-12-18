@@ -5,10 +5,10 @@
 - [X] Remove redundant / useless block variants on all planets
 
   - [X] Moon
-  - [ ] Mars (Aridion)
+  - [X] Mars (Aridion)
   - [ ] Venus (Caldera)
   - [ ] Mercury (Lithon)  (has a ring)
-  - [ ] Caelum-4b (The water planet)
+  - [ ] **Caelum-4b (The water planet)**
 
 # A system for discovering planets and finding trajectories to them.
   - [X] Sextant and astronomy table (gathering orbital charts)  
@@ -31,7 +31,6 @@
   - [ ] 2 Thruster nozzles
   - [ ] 1 Combustion chamber (remove thruster tank)
 
-
 # Computing / Information
 - [ ] New redstone link stuff for easier connectivity.
   - [ ] Frequency filter hub
@@ -43,7 +42,6 @@
   - [ ] Graph writer
   - [ ] Graph reader
   - [ ] Vector store
-
 
 # Polishing of existing features
 - [ ] ...
