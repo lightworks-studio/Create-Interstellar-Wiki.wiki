@@ -39,6 +39,13 @@ Pretty much the same, but with the following changes:
   - The atmospheric concentrater already exists in-game, It produces oxygen and pumps it too (no mechanical pump required)
 - We use a fan to make the oxygen concentrater get air faster, increasing oxygen production.
 
+## RCS Thrusters
+An RCS thruster is just a thruster that can tilt a rocket ship. We don't have to add anything new here, we simply put thrusters in different positions on the rocket and use them to tilt the rocket one way or another.
+
+## Gimbal Thrusters
+Same situation, We dont add anything new to create gimballed thrusters, we simply attatch the entire thruster setup to a tilting mechanism, so we can tilt the entire thruster from the outside. We could however add the following new components to make this easier:
+- Hydraulic rods (Like something similar to https://modrinth.com/mod/create-aeronautics-transmission-linkage)
+
 -------
 
 
