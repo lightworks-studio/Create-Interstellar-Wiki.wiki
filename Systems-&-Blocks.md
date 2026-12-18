@@ -100,3 +100,15 @@ Allow multiple **Orbital Charts** (Earth/Home, Sun, target planets, and telescop
       * You can't just walk up walls, they only work on iron blocks, ship materials  
         * You have to jump to reach the next block, which requires you to lift off the ground. On earth, trying to do this would instantly make you fall, so they only work in 0 gravity
 
+# New metal blocks
+* There are 2 kinds of block variants: the kind that minecraft wants you to explore and get a variety of (wood) and the kind that you can make any color of instantly (terracotta and concrete)  
+* We add iron sheetmetal  
+  1. Its easier to make than titanium   
+  2. Its light (good for decorating large aircraft)  
+  3. It can be dyed any color  
+
+## We will not add heat burn up. here's why  
+  1. It limits how the player can design their ships to very strict limitations.  
+  2. Its generally frustrating rather than fun   
+* Other metal variants   
+  1. We may want to remove these as the only purpose is for gating certain things behind planetary exploration, which we can do in other ways.
