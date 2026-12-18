@@ -19,8 +19,6 @@
   - [X] Interplanetary navigator.
   - [X] Auto Lander
   - [ ] Sextant Tracker
-  - [ ] A block to detect velocity
-  - [ ] A block to detect gravity
 
 # Misc
 - [ ] Gravity / orbiting of planets within the universe.
@@ -28,9 +26,11 @@
 - [ ] Possibly, a system for easier maneuverability in zero gravity.
   - [ ] Magnetic boots?
   - [ ] Player tilting?
-- [ ] New metal blocks! (Think create steam n rails)
-- [ ] A liquid fuel thruster (A rocket thruster but without the oxygen requirement
-- [ ] DESIGN FIRST: Thruster rework, to make assembling thrusters more customizable and fun?
+- [ ] New metal blocks! (Think create steam n rails) (SEE DESIGN DOCS)
+- [ ] New thruster blocks, instead of the current ones we have (SEE DESIGN DOCS)
+  - [ ] 2 Thruster nozzles
+  - [ ] 1 Combustion chamber (remove thruster tank)
+
 
 # Computing / Information
 - [ ] New redstone link stuff for easier connectivity.
