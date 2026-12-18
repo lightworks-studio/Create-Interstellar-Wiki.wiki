@@ -9,18 +9,21 @@ Our thrust assembly is similar to steam engines in that we have certain requirem
 ## Thruster blocks
 ### Combustion chamber 
   * We input fuel and oxygen into the top and or sides  
-  * It can be 1x1, 2x2 or 3x3  
-  * we can stack combustion blocks  
-  * It's self-sustaining once started  
-  * The nozzle must be connected directly to the combustion chamber or afterburner   
+  * Multi-block (It can be 1x1, 2x2 or 3x3, just like fuel tanks, but we can tilt it on its side too)
+  * The rocket's reaction is dependent on redstone. Redstone on = thrust; Redstone off = no thrust.  
+ 
+### nozzles
+* The nozzle must be connected directly to the combustion chamber or afterburner
+* All nozzles are Multi-block
 
-### Wide-cone nozzle
+#### Wide-cone nozzle
 * Used primarily for rocket engines.
-* Multi-block
 
-### Narrow cone nozzle
+#### Narrow cone nozzle
 * Used primarily for jet engines
-* Multi-block
+
+### ~~Afterburner~~
+Skip for now, lets keep things simple.
 
 ### Liquid hose
 * Acts as an easy way to transfer fuel between simulated contraptions without having to store them as tanks and use docking connectors.
