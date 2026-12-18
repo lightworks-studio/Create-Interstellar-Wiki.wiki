@@ -22,9 +22,7 @@ Goal: wireless signals without endless frequency searching and collision issues.
 - If we change the frequency ship UUID in the hub, it will rearrange it on all redstone links registered within the frequency hub.
 
 # Thrusters
-- Rocket thruster (added).
-- RCS thruster (added).
-- Regular thruster (no oxygen requirement).
+See [[Thrusters]]
 
 ### Thruster Tank
 - A dual-chambered tank that takes in oxygen and fuel, for easy access to thrusters.
