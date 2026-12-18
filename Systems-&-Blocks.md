@@ -1,5 +1,5 @@
 # Vector Data
-See [[Vector Data]] For more info
+See [[Vector Data]]
 
 ## Planned Vector Components
 - Vector store: easy reading and writing of vector data.
@@ -21,6 +21,9 @@ Goal: wireless signals without endless frequency searching and collision issues.
 - Each frequency filter name maps to a redstone frequency filter ship UUID.
 - If we change the frequency ship UUID in the hub, it will rearrange it on all redstone links registered within the frequency hub.
 
+
+
+
 # Thrusters
 See [[Thrusters]]
 
@@ -38,14 +41,22 @@ Takes as input, a sextant for a target. It controls a kinetic solver to move us 
 - When we get close to the target, turn on a redstone pulse to signal whatever landing circuits we need to begin.  
    * We have an auto lander block which makes it easier for the player to safely land the ship on the planet. Or The player can build their own landing means easily using components provided to do so. 
 
-# Components provided to allow players to build their own navigation/landing systems
-* Sextant seeker  
-  * Like a lodestone tracker but in 3d.  
-* ~~Lidar (or radar) used for distance detection~~
-  * Determine large distances  
-  * If we cant easily repurpose transmitters for distance detection, we will just use lidar.  
-* A block that sets the target orientation of a kinetic solver.  
-* We already have a block that sets the target position of a kinetic solver (it is the flight director)
+## Auto-Landing station
+Controls the kinetic solver to land the ship safely on the planet
+* This has a very narrow use case, and the only reason it exists is because it would be infeasible to safely land the ship in the same way.
+
+## Sextant tracker 
+  * We supply a sextant to give it a target orientation   
+  * If we leave it empty, the target orientation is the direction of the block  
+
+## Accelerometer   
+  * Reports angular and linear velocity in vector data and redstone  
+
+## Gravity sensor   
+  * ~~We might be able to use a gimbal sensor block in aeronautics for this instead~~  
+    * The gimbal sensor can only be placed downwards  
+  * Hook a vector link to it to report the gravity vector and magnitude 
+
 
 # Sextant
 * You can look into it  
