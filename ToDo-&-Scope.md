@@ -1,7 +1,7 @@
 
 
 # 6 fictional planets, one of which is Earth:
-- [ ] Remove redundant / useless block variants on all planets
+- [X] Remove redundant / useless block variants on all planets
 
   - [X] Moon
   - [ ] Mars (Aridion)
@@ -10,7 +10,7 @@
   - [ ] Caelum-4b (The water planet)
 
 # A system for discovering planets and finding trajectories to them.
-  - [X] Sexton and astronomy table (gathering orbital charts)  
+  - [X] Sextant and astronomy table (gathering orbital charts)  
   - [X] Telescope
 
 # A system for navigating space.
@@ -20,7 +20,6 @@
   - [ ] Sextant Tracker
   - [ ] A block to detect velocity
   - [ ] A block to detect gravity
-  - [ ] Kinetic Alignment block (Sets target orientation of kinetic solver)
 
 # Misc
 - [ ] Gravity / orbiting of planets within the universe.
