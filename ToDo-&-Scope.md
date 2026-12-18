@@ -1,4 +1,5 @@
 
+**Visit the [To-Do Board (Github)](https://github.com/orgs/lightworks-studio/projects/4).** It is where all our specific tasks are created and assigned. 
 
 # 6 fictional planets, one of which is Earth:
 - [X] Remove redundant / useless block variants on all planets
