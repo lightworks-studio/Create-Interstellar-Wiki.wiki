@@ -126,3 +126,11 @@ Allow multiple **Orbital Charts** (Earth/Home, Sun, target planets, and telescop
 
 # New metal blocks
 see [[decorative blocks]]
+
+# Fuel Powered Energy
+* Fuel engine
+
+# Electrical Energy
+* Generator / Electric motor
+* Electrical wires / connectors
+* Electrical battery (Accumulator)
