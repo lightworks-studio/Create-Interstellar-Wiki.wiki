@@ -1,7 +1,9 @@
 # [Create Interstellar - Internal Wiki](Home)
 * [[Todo & Scope]]
-* [[Systems & Blocks]]
-* [[Getting into space (Step by step)]]
+* **[[Gameplay Systems]]**
+* [[Core Simulation & Engineering]]
+* [[Visuals & Aesthetics]]
+* [[Progression]]
 
 ## Bugs
 * [[Bugs - Sable]]
