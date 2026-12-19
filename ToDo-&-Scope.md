@@ -3,7 +3,7 @@
 
 Generally, Everything we work on falls under these main categories: 
 
-### 1. Gameplay Systems (The Craft & The Journey)
+### 1. Gameplay Systems
   * Observation & Navigation
   * Rocket Hardware & Propulsion
   * Flight, Orbiting & Landing
