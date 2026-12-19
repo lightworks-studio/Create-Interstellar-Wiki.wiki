@@ -3,22 +3,22 @@
 
 Generally, Everything we work on falls under these main categories: 
 
-* Gameplay Systems (The Craft & The Journey)
+1. Gameplay Systems (The Craft & The Journey)
   * Observation & Navigation
   * Rocket Hardware & Propulsion
   * Flight, Orbiting & Landing
   * Life Support & Survival
 
-* Core Simulation & Engineering (Under the Hood)
+2. Core Simulation & Engineering (Under the Hood)
   * Physics, Sublevels & Flight Reliability
 
-* Progression (Why You Fly)
+3. Progression (Why You Fly)
   * Planets, Lore & Exploration
   * Space Infrastructure & Logistics
   * Progression, Pacing & Ecosystem Integration
   * Failure Modes & Diagnostics
 
-* Visuals & Aesthetics
+4. Visuals & Aesthetics
 
 
 ---
