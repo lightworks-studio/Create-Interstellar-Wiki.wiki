@@ -1,4 +1,7 @@
-Welcome to the Create-Interstellar-Wiki!
+<img src="https://github.com/lightworks-studio/Create-Interstellar-Wiki/blob/main/assets/logo/logo-512.png?raw=true"
+ style="max-width:100px" />
+
+# Welcome to the Create Interstellar Design / To-Do Wiki!
 
 **Visit the [To-Do Board (Github)](https://github.com/orgs/lightworks-studio/projects/4).** It is where all our specific tasks are created and assigned. 
 
