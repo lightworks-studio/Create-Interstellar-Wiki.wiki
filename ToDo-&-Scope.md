@@ -1,7 +1,23 @@
 
 **Visit the [To-Do Board (Github)](https://github.com/orgs/lightworks-studio/projects/4).** It is where all our specific tasks are created and assigned. 
 
-# 6 fictional planets, one of which is Earth:
+Generally, Everything we work on falls under these main categories: 
+* Core Simulation & Engineering (Under the Hood)
+  * Physics, Sublevels & Flight Reliability
+* Gameplay Systems (The Craft & The Journey)
+  * Observation & Navigation
+  * Rocket Hardware & Propulsion
+  * Flight, Orbiting & Landing
+  * Life Support & Survival
+* Progression (Why You Fly)
+  * Planets, Lore & Exploration
+  * Space Infrastructure & Logistics
+  * Progression, Pacing & Ecosystem Integration
+* Visuals & Aesthetics
+* Edge Cases
+  * Failure Modes & Diagnostics
+
+# To-Do
 - [X] Remove redundant / useless block variants on all planets
 
   - [X] Moon
