@@ -98,7 +98,6 @@ Generally, Everything we work on falls under these main categories:
 * [ ] **Revisit Progression *(Low Priority — after other systems are implemented)*:** Properly gate planets in a satisfying way without relying on bloat metal variants or heat burn-up mechanics
 
 ### Visuals & Aesthetics
-* [ ] **New Metal Blocks** *(Create: Steam 'n' Rails style)*
 * [ ] **Iron Sheetmetal:** Easier to craft than titanium, lightweight (for large aircraft), dyeable any color
 * [ ] **Design problem — Removed Block Variants:** Decide what to do with **Aridion Steel**, **Tungsten**, **Titanium** pillars, planetary pillars, and chiseled blocks
 * [ ] **Style Vector Data *(Low Priority)*:** Make vector visuals feel more Create-centered
