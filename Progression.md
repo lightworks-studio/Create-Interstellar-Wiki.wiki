@@ -1,3 +1,7 @@
+# Lore
+See [[Lore]]
+
+# Getting into space (Step by step)
 The easiest way to design the system for progression is
 1. functionality first (Do what the easiest thing is to get us into space with the proper blocks / items)
 2. Add gating and progression later (It's easier to add progression steps in-between what was easy, than to remove or refactor existing progression later)
