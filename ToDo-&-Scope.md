@@ -76,7 +76,7 @@ Generally, Everything we work on falls under these main categories:
 * [X] **Kinetic Solver** (specify target orientation/position; moves connected endpoints to reach it)
 * [X] **Interplanetary Navigator**
 * [X] **Auto-Landing Station** (controls Kinetic Solver for safe planetary landing)
-* [ ] **Flight Director** (takes Sextant target, drives Kinetic Solver around obstacles, sends redstone pulse near target to trigger landing circuits)
+* [X] **Flight Director** (takes Sextant target, drives Kinetic Solver around obstacles, sends redstone pulse near target to trigger landing circuits)
 * [ ] **Sextant Tracker** (supplies Sextant target orientation; defaults to block facing direction if empty)
 * [ ] **Accelerometer** (reports angular & linear velocity in vector data and redstone)
 * [ ] **Gravity Sensor** (hook to Vector Link to report gravity vector & magnitude; needed because Aeronautics gimbal sensor only places downwards)
