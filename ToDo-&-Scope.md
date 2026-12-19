@@ -13,9 +13,9 @@ Generally, Everything we work on falls under these main categories:
   * Planets, Lore & Exploration
   * Space Infrastructure & Logistics
   * Progression, Pacing & Ecosystem Integration
-* Visuals & Aesthetics
-* Edge Cases
   * Failure Modes & Diagnostics
+* Visuals & Aesthetics
+
 
 ---
 
