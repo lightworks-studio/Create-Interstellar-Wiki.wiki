@@ -35,7 +35,7 @@ Generally, Everything we work on falls under these main categories:
   * [ ] **Frequency Filter (Item):** Stores ship UUID (linked to hub) + human-readable frequency name (e.g., *"Ship thrusters"*, *"Ship pan X"*)
   * [ ] **Frequency Hub:** Tracks all registered filter names, maps each to the ship UUID, and rearranges all registered redstone links when the UUID is rotated
 
-
+#### Vector Data
 * [X] **Vector Links** (wireless Transmitter/Receiver using 2-item frequency pair, with last-known-state caching)
 * [X] **Vector Blocks** (6-slot bundle: `X, Y, Z, W, A, B`; state-based, sparse, source-addressed)
 * [X] **Vector Store:** 6-slot buffer with manual UI edits (cleared on incoming update), per-slot source/slot mapping on input side, emits on redstone rising edge, Display Link source
@@ -44,6 +44,7 @@ Generally, Everything we work on falls under these main categories:
   * [ ] Polishing of UI and behavior
 * [ ] **Graph Reader** Reads graphs
 * [ ] **Create Display Link Integration:** Expose dynamic vector data to Display Boards, Nixie Tubes, signs, and lecterns
+* [ ] Handle **Vector Data** edge cases and bugs
 
 ### Observation & Navigation
 
@@ -96,12 +97,11 @@ Generally, Everything we work on falls under these main categories:
 ### Progression, Pacing & Ecosystem Integration
 * [ ] **Revisit Progression *(Low Priority — after other systems are implemented)*:** Properly gate planets in a satisfying way without relying on bloat metal variants or heat burn-up mechanics
 
-# Visuals & Aesthetics
+### Visuals & Aesthetics
 * [ ] **New Metal Blocks** *(Create: Steam 'n' Rails style)*
 * [ ] **Iron Sheetmetal:** Easier to craft than titanium, lightweight (for large aircraft), dyeable any color
 * [ ] **Design problem — Removed Block Variants:** Decide what to do with **Aridion Steel**, **Tungsten**, **Titanium** pillars, planetary pillars, and chiseled blocks
 * [ ] **Style Vector Data *(Low Priority)*:** Make vector visuals feel more Create-centered
 
-### Failure Modes & Diagnostics
-* [ ] Handle **Vector Data** edge cases and bugs
+### Failures
 * [ ] (Design problem:) Decide what to do when the player loses their ship in deep space!
