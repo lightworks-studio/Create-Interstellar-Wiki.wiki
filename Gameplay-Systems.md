@@ -51,6 +51,9 @@ Takes as input, a sextant for a target. It controls a kinetic solver to move us 
 - When we get close to the target, turn on a redstone pulse to signal whatever landing circuits we need to begin.  
    * We have an auto lander block which makes it easier for the player to safely land the ship on the planet. Or The player can build their own landing means easily using components provided to do so. 
 
+### Proposal: Replace flight director with seated entity (Similar to mob train conductors)
+Let's wait on this one until last, since A. the model/block took a lot of work to get right, and b. We want to be absolutely sure about this first. 
+
 ## Auto-Landing station
 Controls the kinetic solver to land the ship safely on the planet
 * This has a very narrow use case, and the only reason it exists is because it would be infeasible to safely land the ship in the same way.
