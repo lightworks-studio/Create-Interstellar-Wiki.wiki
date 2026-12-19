@@ -1,5 +1,6 @@
 # [Create Interstellar - Internal Wiki](Home)
-* [[Todo & Scope]]
+
+## [[Todo & Scope]]
 * **[[Gameplay Systems]]**
 * [[Core Simulation & Engineering]]
 * [[Visuals & Aesthetics]]
