@@ -64,12 +64,12 @@ Generally, Everything we work on falls under these main categories:
 
 ### Rocket Hardware & Propulsion
 
-* [ ] Replace current thruster blocks with modular, steam-engine-style thrust assembly *(requires combustion size, nozzle size, fuel supply, oxygen supply)*
-  * [ ] **Combustion Chamber:** Multi-block (`1x1`, `2x2`, `3x3`, tiltable), fuel/O₂ input on top/sides, redstone on/off thrust control
-  * [ ] **Wide-Cone Nozzle:** Multi-block, primarily for rocket engines (must connect directly to combustion chamber)
+* [X] Replace current thruster blocks with modular, steam-engine-style thrust assembly *(requires combustion size, nozzle size, fuel supply, oxygen supply)*
+  * [X] **Combustion Chamber:** Multi-block (`1x1`, `2x2`, `3x3`, tiltable), fuel/O₂ input on top/sides, redstone on/off thrust control
+  * [X] **Wide-Cone Nozzle:** Multi-block, primarily for rocket engines (must connect directly to combustion chamber)
   * [ ] **Narrow-Cone Nozzle:** Multi-block, primarily for jet engines
-  * [ ] **Liquid Hose:** Fuel transfer between simulated contraptions without tanks/docking connectors
-  * [ ] Remove **Thruster Tank** *(originally added for dual-chamber O₂/fuel capacity)*
+  * [X] **Liquid Hose:** Fuel transfer between simulated contraptions without tanks/docking connectors
+  * [X] Remove **Thruster Tank** *(originally added for dual-chamber O₂/fuel capacity)*
 
 ### Flight, Orbiting & Landing
 
