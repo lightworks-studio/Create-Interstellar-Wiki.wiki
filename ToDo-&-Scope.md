@@ -54,7 +54,7 @@ Generally, Everything we work on falls under these main categories:
   * [X] Objectify outputted coordinates to literal position (invariant of sextant reference offset)
 
 * [X] **Sextant**
-  * [ ] Bind to **Interplanetary Navigator**, **Telescope**, or **Vector Link** (3D `X,Y,Z` = exact target; 2D `X,Y` = sky direction)
+  * [ ] Bind to **Flight Director**, **Telescope**, or **Vector Link** (3D `X,Y,Z` = exact target; 2D `X,Y` = sky direction)
   * [X] Spyglass-style view with directional arrow to target
   * [X] Select one or more planetary bodies from an **Almanac** in inventory (require 3+ static bodies for accurate telescope reading)
 
@@ -74,7 +74,7 @@ Generally, Everything we work on falls under these main categories:
 ### Flight, Orbiting & Landing
 
 * [X] **Kinetic Solver** (specify target orientation/position; moves connected endpoints to reach it)
-* [X] **Interplanetary Navigator**
+* [X] **Flight Director**
 * [X] **Auto-Landing Station** (controls Kinetic Solver for safe planetary landing)
 * [X] **Flight Director** (takes Sextant target, drives Kinetic Solver around obstacles, sends redstone pulse near target to trigger landing circuits)
 * [ ] **Sextant Tracker** (supplies Sextant target orientation; defaults to block facing direction if empty)
