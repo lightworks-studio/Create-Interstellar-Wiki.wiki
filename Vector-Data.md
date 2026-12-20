@@ -74,7 +74,7 @@ Emits time-related state periodically (when changed), including:
 - `Y`: fractional in-game day
 - `Z`: integer day
 
-### Mechanical Servo (consumer example)
+### ~~Mechanical Servo (Skip for now)~~
 Receives vector input and uses the `X` slot as its target angle (degrees).
 
 ## Display Integration (Create Display Link)
