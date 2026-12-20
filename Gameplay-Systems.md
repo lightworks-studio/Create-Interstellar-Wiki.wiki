@@ -58,17 +58,9 @@ Let's wait on this one until last, since A. the model/block took a lot of work t
 Controls the kinetic solver to land the ship safely on the planet
 * This has a very narrow use case, and the only reason it exists is because it would be infeasible to safely land the ship in the same way.
 
-## Sextant tracker 
-  * We supply a sextant to give it a target orientation   
-  * If we leave it empty, the target orientation is the direction of the block  
-
-## Accelerometer   
-  * Reports angular and linear velocity in vector data and redstone  
-
-## Gravity sensor   
-  * ~~We might be able to use a gimbal sensor block in aeronautics for this instead~~  
-    * The gimbal sensor can only be placed downwards  
-  * Hook a vector link to it to report the gravity vector and magnitude 
+## Aeronautics block modifications
+* Gimbal Sensor: We update this block towards the gravity of planets we are orbiting
+* Navigation table: We update this block to point towards the target of a bound sextant
 
 
 # Sextant
