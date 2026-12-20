@@ -21,14 +21,21 @@ Generally, Everything we work on falls under these main categories:
 
 ---
 
----
+## Unsolved design problems
+- [ ] Decide what to do when the player loses their ship in deep space!
 
-### Physics, Sublevels & Flight Reliability
+## Reliability / Bugs
 
 * [ ] Ensure all endpoints (e.g., RCS thrusters) work with the **Kinetic Solver**
 * [ ] Fix **Kinetic Solver** cheat force so it only applies when the ship actually has the endpoints to do so
 * [ ] Gravity / orbiting of planets within the universe
 * [ ] Orbital mechanics
+* [ ] Foolproof vector data (fix bugs)
+
+---
+
+### Progression, Pacing & Ecosystem Integration
+* [ ] **Revisit Progression *(Low Priority — after other systems are implemented)*:** Properly gate planets in a satisfying way without relying on bloat metal variants or heat burn-up mechanics
 
 ### Computing Information
 * [ ] **Frequency Hub & Frequency Filter** (drive-by-wire style wireless signals without collision/searching)
@@ -47,7 +54,6 @@ Generally, Everything we work on falls under these main categories:
 * [ ] Handle **Vector Data** edge cases and bugs
 
 ### Observation & Navigation
-
 * [X] **Sextant & Astronomy Table** (gathering **Orbital Charts** with paper/books/ink + Orbit graph)
 * [X] **Telescope**
   * [X] Emit sparse `X` (yaw) / `Y` (pitch) vector on aim change
@@ -63,7 +69,6 @@ Generally, Everything we work on falls under these main categories:
   * [ ] Visual update to graph charts
 
 ### Rocket Hardware & Propulsion
-
 * [X] Replace current thruster blocks with modular, steam-engine-style thrust assembly *(requires combustion size, nozzle size, fuel supply, oxygen supply)*
   * [X] **Combustion Chamber:** Multi-block (`1x1`, `2x2`, `3x3`, tiltable), fuel/O₂ input on top/sides, redstone on/off thrust control
   * [X] **Wide-Cone Nozzle:** Multi-block, primarily for rocket engines (must connect directly to combustion chamber)
@@ -72,7 +77,6 @@ Generally, Everything we work on falls under these main categories:
   * [X] Remove **Thruster Tank** *(originally added for dual-chamber O₂/fuel capacity)*
 
 ### Flight, Orbiting & Landing
-
 * [X] **Kinetic Solver** (specify target orientation/position; moves connected endpoints to reach it)
 * [X] **Flight Director**
 * [X] **Auto-Landing Station** (controls Kinetic Solver for safe planetary landing)
@@ -81,25 +85,17 @@ Generally, Everything we work on falls under these main categories:
 * [ ] **Update Gimbal sensor** to tell us the gravity of planets nearby.
 
 ### Life Support & Survival
-
 * [ ] Zero-gravity maneuverability
 * [ ] **Magnetic Boots** (walk on iron/ship materials in 0G only; jumping lifts off)
 * [ ] Player tilting?
 
 ### Planets, Lore & Exploration
-
 * [X] Add biomes to **Mars (Aridion)**
 * [ ] Add biomes to **Venus (Caldera)**
 * [ ] Add biomes to **Mercury (Lithon)** *(has a ring)*
 * [ ] Design and start worldgen on **Caelum-4b** *(the water planet)*
 
-### Progression, Pacing & Ecosystem Integration
-* [ ] **Revisit Progression *(Low Priority — after other systems are implemented)*:** Properly gate planets in a satisfying way without relying on bloat metal variants or heat burn-up mechanics
-
 ### Visuals & Aesthetics
 * [ ] **Iron Sheetmetal:** Easier to craft than titanium, lightweight (for large aircraft), dyeable any color
 * [ ] **Design problem — Removed Block Variants:** Decide what to do with **Aridion Steel**, **Tungsten**, **Titanium** pillars, planetary pillars, and chiseled blocks
 * [ ] **Style Vector Data *(Low Priority)*:** Make vector visuals feel more Create-centered
-
-### Failures
-* [ ] (Design problem:) Decide what to do when the player loses their ship in deep space!
