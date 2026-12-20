@@ -78,7 +78,6 @@ Generally, Everything we work on falls under these main categories:
 * [X] **Auto-Landing Station** (controls Kinetic Solver for safe planetary landing)
 * [X] **Flight Director** (takes Sextant target, drives Kinetic Solver around obstacles, sends redstone pulse near target to trigger landing circuits)
 * [X] **Sextant Tracker** (supplies Sextant target orientation; defaults to block facing direction if empty)
-* [ ] **Accelerometer** (reports angular & linear velocity in vector data and redstone)
 * [ ] **Update Gimbal sensor** to tell us the gravity of planets nearby.
 
 ### Life Support & Survival
