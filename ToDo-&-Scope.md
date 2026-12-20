@@ -22,6 +22,14 @@ Generally, Everything we work on falls under these main categories:
 ---
 
 ## Unsolved design problems
+- [ ] How to switch off vector signals, signal switch?
+  - [ ] Low priority
+- [ ] Revisit progression, to ensure we can properly gate planets in a satisfactory way
+  - [ ] Low priority, Wait until After implementing other systems
+- [ ] What to do with block variants that we are removing (aridion steel, tungsten?)
+  - [ ] High priority, We want to keep the cool textures, but not include useless metal blocks that don't do anything.
+- [ ] How to style vector data to make it feel create centered
+  - [ ] Low priority, aesthetic issue, not functional one.
 - [ ] Decide what to do when the player loses their ship in deep space!
 
 ## Reliability / Bugs
@@ -38,9 +46,9 @@ Generally, Everything we work on falls under these main categories:
 * [ ] **Revisit Progression *(Low Priority — after other systems are implemented)*:** Properly gate planets in a satisfying way without relying on bloat metal variants or heat burn-up mechanics
 
 ### Computing Information
-* [ ] **Frequency Hub & Frequency Filter** (drive-by-wire style wireless signals without collision/searching)
-  * [ ] **Frequency Filter (Item):** Stores ship UUID (linked to hub) + human-readable frequency name (e.g., *"Ship thrusters"*, *"Ship pan X"*)
-  * [ ] **Frequency Hub:** Tracks all registered filter names, maps each to the ship UUID, and rearranges all registered redstone links when the UUID is rotated
+* [X] **Frequency Hub & Frequency Filter** (drive-by-wire style wireless signals without collision/searching)
+  * [X] **Frequency Filter (Item):** Stores ship UUID (linked to hub) + human-readable frequency name (e.g., *"Ship thrusters"*, *"Ship pan X"*)
+  * [X] **Frequency Hub:** Tracks all registered filter names, maps each to the ship UUID, and rearranges all registered redstone links when the UUID is rotated
 
 #### Vector Data
 * [X] **Vector Links** (wireless Transmitter/Receiver using 2-item frequency pair, with last-known-state caching)
