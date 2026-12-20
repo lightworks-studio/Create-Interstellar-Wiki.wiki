@@ -63,6 +63,9 @@ A recorder block for charting/logging vector values.
 - Writes/commits a row to the inserted graph sheet on a **redstone rising edge** (one row per pulse).
 - State resyncs do not create fake rows by themselves; the rising edge is what commits.
 
+### Graph reader
+A block that reads a graph chart and returns the data in the form of vector signals.
+
 ### Telescope
 Emits a sparse vector state when its aim changes:
 - `X`: pointing X (yaw-based coordinate)
